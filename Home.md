@@ -26,7 +26,7 @@ We have two types of issue templates available:
 
 ## 🚀 Getting Started
 
-1. Review the [Instructions PDF](Instructions-Canada-Computers-Tools.pdf) for detailed setup and usage
+1. Review the [Instructions PDF](https://github.com/Dawnbrightsu/IssuesCanadaComputersTools/blob/main/Instructions%20Canada%20Computers%20Tools.pdf) for detailed setup and usage
 2. Report any issues using our structured templates
 3. Submit feature suggestions to help improve the tools
 
