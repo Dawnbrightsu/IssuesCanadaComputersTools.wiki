@@ -5,7 +5,7 @@ Welcome to the Canada Computers Tools documentation and issue tracking repositor
 ## 📋 Instructions & Documentation
 
 ### Main Instructions
-📄 **[Instructions Canada Computers Tools](Instructions-Canada-Computers-Tools.pdf)Instructions-Canada-Computers-Tools.pdf** - Complete guide and instructions for using the Canada Computers Tools suite.
+📄 **[Instructions Canada Computers Tools](https://github.com/Dawnbrightsu/IssuesCanadaComputersTools/blob/main/Instructions-Canada-Computers-Tools.pdf)** - Complete guide and instructions for using the Canada Computers Tools suite.
 
 ## 🛠 Tools Available
 
