@@ -12,10 +12,10 @@ Welcome to the Canada Computers Tools documentation and issue tracking repositor
 This repository tracks issues and suggestions for the following tools:
 
 - **Service Dashboard** - Service management and tracking
-- **Sales Tracker** - Sales monitoring and reporting  
-- **ERP Functions** - Enterprise resource planning integration
-- **Daily Results** - Daily reporting and analytics
-- **Service Inventory** - Inventory management for services
+- **Sales Meetings** - Exports Annual Results for Monthly Meetings 
+- **Change Log** - Gives the Latest Updates
+- **Daily Results** - Exports Daily Results for Morning Meetings
+- **Service Inventory** - Exports Service Inventory
 
 ## 📝 Issue Templates
 
